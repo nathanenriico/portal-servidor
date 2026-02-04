@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Amigo do Servidor — Parcerias</title>
+  <meta name="description" content="Programa Amigo do Servidor — cadastre sua empresa como parceira e ofereça benefícios a servidores públicos.">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  
+
+  <header class="topbar">
+    <div class="container topbar-inner center">
+      <div class="brand center">
+        <img src="./assets/logotipo.png" alt="Brasão da Prefeitura" class="top-logo">
+        <div class="brand-text">
+          <div class="city">Prefeitura de Atibaia</div>
+        </div>
+      </div>
+      <div class="search">
+        <input type="search" placeholder="Digite a sua busca">
+      </div>
+    </div>
+    <nav class="main-nav">
+      <div class="container">
+        <a href="#">Prefeitura</a>
+        <a href="#">Serviços</a>
+        <a href="#">Legislação</a>
+        <a href="#">Licitações</a>
+        <a href="#">Transparência</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section id="beneficios" class="section container">
+      <h2>Por que ser parceiro?</h2>
+      <div class="grid benefits">
+        <div class="benefit">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path stroke="currentColor" stroke-width="2" d="M3 12h18"/></svg>
+          <h3>Visibilidade</h3>
+          <p>Alcance milhares de servidores por meio do nosso portal e comunicações internas.</p>
+        </div>
+        
+        <div class="benefit">
+          <svg class="icon" viewBox="0 0 24 24" fill="none"><path stroke="currentColor" stroke-width="2" d="M3 6h18v12H3z"/></svg>
+          <h3>Vitrine Oficial</h3>
+          <p>Divulgação da sua marca unida à imagem da Prefeitura.</p>
+        </div>
+        <div class="benefit">
+          <svg class="icon" viewBox="0 0 24 24" fill="none"><path stroke="currentColor" stroke-width="2" d="M4 6l8 6 8-6"/></svg>
+          <h3>Credibilidade</h3>
+          <p>Associe sua empresa à marca da prefeitura.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="como-funciona" class="section light">
+      <div class="container">
+        <h2>Como funciona</h2>
+        <ol class="steps">
+          <li><strong>1. Cadastro</strong><span>Preencha o formulário de adesão.</span></li>
+          <li><strong>2. Análise Técnica</strong><span>Avaliação via 1Doc (documentação jurídica e comercial).</span></li>
+          <li><strong>3. Assinatura Digital</strong><span>Contrato assinado digitalmente.</span></li>
+          <li><strong>4. Divulgação</strong><span>Receba o selo e participe das campanhas.</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="form" class="section container">
+      <h2>Adira como parceiro</h2>
+      <form id="adhesionForm" class="form" novalidate>
+        <input type="text" name="website" id="honeypot" class="honeypot" autocomplete="off">
+        <div class="field">
+          <label for="company">Nome da Empresa</label>
+          <input id="company" name="company" type="text" required>
+        </div>
+        <div class="field">
+          <label for="cnpj">CNPJ</label>
+          <input id="cnpj" name="cnpj" inputmode="numeric" maxlength="18" placeholder="00.000.000/0000-00" required>
+        </div>
+        <div class="field">
+          <label for="segment">Ramo de Atividade</label>
+          <select id="segment" name="segment" required>
+            <option value="">Selecione</option>
+            <option>Comércio</option>
+            <option>Serviços</option>
+            <option>Saúde</option>
+            <option>Educação</option>
+            <option>Outro</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="benefit">Proposta de Benefício</label>
+          <textarea id="benefit" name="benefit" maxlength="500" rows="4" required></textarea>
+        </div>
+        <div class="field two">
+          <div>
+            <label for="contact">Nome do Responsável</label>
+            <input id="contact" name="contact" type="text" required>
+          </div>
+          <div>
+            <label for="whatsapp">WhatsApp</label>
+            <input id="whatsapp" name="whatsapp" inputmode="tel" placeholder="(00) 90000-0000" required>
+          </div>
+        </div>
+        <div class="actions">
+          <button type="submit" class="btn primary">Enviar proposta</button>
+        </div>
+        <p class="privacy">Seus dados serão usados apenas para avaliação e abertura de processo no 1Doc.</p>
+        <div id="formMessage" role="status" aria-live="polite"></div>
+      </form>
+    </section>
+
+    <section id="faq" class="section container light">
+      <h2>Dúvidas frequentes</h2>
+      <div class="faq">
+        <details>
+          <summary>Como funciona a análise jurídica?</summary>
+          <p>Recebemos a documentação e a 1Doc faz a verificação técnica para aprovação.</p>
+        </details>
+        <details>
+          <summary>Quais tipos de benefício são aceitos?</summary>
+          <p>Descontos diretos, condições especiais e serviços exclusivos para servidores.</p>
+        </details>
+        <details>
+          <summary>Preciso pagar para participar?</summary>
+          <p>A adesão é gratuita; custos podem ocorrer apenas para materiais promocionais opcionais.</p>
+        </details>
+        <details>
+          <summary>Quanto tempo leva até a divulgação?</summary>
+          <p>Após assinatura, a divulgação é programada em até 7 dias úteis.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <img src="assets/logo-placeholder.svg" alt="Logomarca institucional" class="logo">
+        <p>Programa Amigo do Servidor — Iniciativa institucional para valorização dos servidores públicos.</p>
+      </div>
+      <div>
+        <h4>Contato</h4>
+        <p>Email: contato@exemplo.gov.br</p>
+        <p>Telefone: (00) 0000-0000</p>
+      </div>
+      <div>
+        <h4>Legal</h4>
+        <p><a href="#">Política de Privacidade</a></p>
+        <p><a href="#">Termos</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <a id="whatsappFloat" class="whatsapp-float" href="#" aria-label="Fale conosco via WhatsApp">Fale conosco</a>
+
+  <script src="js/script.js" defer></script>
+</body>
+</html>

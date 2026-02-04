@@ -1,0 +1,40 @@
+IDEIA PROJETO AMIGO DO SERVIDOR
+
+Planejamento: Programa Amigo do Servidor
+1. Objetivo Central
+
+Estabelecer parcerias com empresas privadas para oferecer benefícios exclusivos (descontos, viagens, serviços) aos servidores públicos, utilizando uma estrutura 100% digital.
+
+2. Canais de Atendimento e Captação
+
+• Site (Landing Page): Interface simples para prospecção e cadastro de novas empresas. Deve conter a proposta de valor para o parceiro e formulário de adesão.
+
+• WhatsApp Business: Canal de suporte e primeiro contato para empresas sem maturidade digital, servindo como ponte para o fluxo oficial.
+
+• Plataforma 1Doc: Cérebro da operação. Onde ocorre a tramitação, análise documental e formalização jurídica.
+
+3. Fluxograma do Modelo de Negócio
+
+• Entrada: Captação via Site/WhatsApp -> Preenchimento de formulário de intenção.
+
+• Triagem: Abertura automática de protocolo no 1Doc para análise do setor responsável.
+
+• Análise e Parecer: Verificação de documentos da empresa e viabilidade do benefício oferecido.
+
+• Formalização: Assinatura digital do Termo de Parceria diretamente pelo 1Doc.
+
+• Entrega: Publicação da empresa no Guia de Benefícios e liberação do selo "Amigo do Servidor".
+
+4. Estratégias de Organização no 1Doc
+
+• Criação de Assunto Específico: Configurar o assunto "Parceria Amigo do Servidor" para padronizar os campos.
+
+• Uso de Marcadores: Utilizar a tag `#AmigoDoServidor` para rastreamento rápido de todos os processos.
+
+• Central de Documentos: Pasta dedicada para armazenar os termos de parceria ativos e materiais de divulgação.
+
+5. Diferenciais e Melhorias
+
+• Selo de Parceiro: Identidade visual para as empresas utilizarem em redes sociais e vitrines físicas.
+
+• Automação: Integração do formulário do site com o e-mail de entrada do 1Doc para evitar redigitação de dados.
